@@ -26,6 +26,6 @@ Multi-tenant platform built with Python, FastAPI, Next.js, PostgreSQL, pgvector,
 
 ### [Endstate](https://github.com/substrate-systems/endstate)
 
-Endstate restores apps and supported settings on a Windows PC from a portable profile. Endstate Cloud offers an optional end-to-end encrypted backup of that profile. MakeUseOf and IT-Connect reviewed Endstate.
+Endstate restores apps and supported settings on a Windows PC from a portable profile. Endstate Cloud offers an optional end-to-end encrypted backup of that profile.
 
 Go engine, [Tauri desktop app](https://github.com/substrate-systems/endstate-gui), Apache-2.0
